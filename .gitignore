@@ -1,0 +1,15 @@
+<<<<<<< HEAD
+backend/credentials.json
+backend/state.json
+backend/*.log
+backend/__pycache__/
+backend/*.pyc
+life360_clone/build/
+=======
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+>>>>>>> c8e766500147092cd191325ab2fc7bafa100c0da
